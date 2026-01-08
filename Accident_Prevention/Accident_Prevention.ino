@@ -443,9 +443,9 @@ void setup() {
   lcd.init();
   lcd.backlight();
   lcd.setCursor(0, 0);
-  lcd.print("SISTEM PREVENTIE");
+  lcd.print("SISTEM SIGURANTA");
   lcd.setCursor(0, 1);
-  lcd.print(" ACCIDENTE AUTO");
+  lcd.print(" AUTO");
   delay(3000);
   lcd.clear();
   lcd.setCursor(0, 0);
